@@ -1,56 +1,56 @@
-# 🍕 Pizzaria Italiana
+#  Pizzaria Italiana
 
-> **Um sistema web moderno para centralizar pedidos, facilitar a experiência de compra e otimizar a operação da Pizzaria Italiana.**
+**Sistema web moderno para centralizar pedidos, facilitar a experiência de compra e otimizar a operação da Pizzaria Italiana.*
 
 **Status:** 🚧 Em desenvolvimento
 
 ---
 
-## 🚀 Funcionalidades principais
+##  Funcionalidades principais
 
-* 🛒 **Sistema de pedidos online**
+*  **Sistema de pedidos online**
 
   * Navegação pelo cardápio.
   * Seleção e personalização de produtos.
   * Gerenciamento do carrinho.
   * Finalização de pedidos.
 
-* 💳 **Pagamentos online**
+*  **Pagamentos online**
 
   * Integração com Mercado Pago.
   * Processamento seguro das transações.
 
-* 📍 **Localização e entrega**
+*  **Localização e entrega**
 
   * Geolocalização do cliente.
   * Integração com mapas através do Leaflet.
   * OpenStreetMap como provedor de dados cartográficos.
 
-* 🔔 **Notificações**
+*  **Notificações**
 
   * WhatsApp Business API.
   * E-mail.
   * Push Notifications.
   * Atualizações em tempo real através de WebSocket.
 
-* 🔐 **Segurança**
+*  **Segurança**
 
   * Autenticação e autorização.
   * Spring Security.
   * JWT para autenticação baseada em tokens.
   * Validação de dados com Bean Validation.
 
-* 📊 **Gestão e organização dos pedidos**
+*  **Gestão e organização dos pedidos**
 
   * Centralização das informações.
   * Acompanhamento do status dos pedidos.
   * Redução de erros e retrabalho na operação.
 
-* 📖 **API documentada**
+*  **API documentada**
 
   * Documentação dos endpoints utilizando OpenAPI / Swagger.
 
-* 🧪 **Testes**
+*  **Testes**
 
   * Testes unitários.
   * Testes de integração.
@@ -58,7 +58,7 @@
 
 ---
 
-## 🛠️ Tecnologias, linguagens e ferramentas
+##  Tecnologias, linguagens e ferramentas
 
 ### Front-end
 
@@ -132,7 +132,7 @@
 
 ---
 
-## ⚙️ Pré-requisitos e instalação
+##  Pré-requisitos e instalação
 
 Antes de executar o projeto, certifique-se de possuir instalado:
 
@@ -228,7 +228,7 @@ docker compose up -d --build
 
 ---
 
-## 🎲 Como usar a aplicação
+##  Como usar a aplicação
 
 ### Fluxo principal
 
@@ -270,7 +270,7 @@ Authorization: Bearer SEU_TOKEN_JWT
 
 ---
 
-## 🤝 Como contribuir
+##  Como contribuir
 
 Contribuições são bem-vindas e ajudam a melhorar o projeto.
 
@@ -309,7 +309,7 @@ Procure manter o código organizado, documentado e seguindo os padrões já util
 
 ---
 
-## 📝 Licença
+##  Licença
 
 Este projeto está licenciado sob a **MIT License**.
 
