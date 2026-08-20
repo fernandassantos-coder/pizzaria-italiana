@@ -2,7 +2,7 @@
 
 **Sistema web moderno para centralizar pedidos, facilitar a experiência de compra e otimizar a operação da Pizzaria Italiana.*
 
-**Status:** 🚧 Em desenvolvimento
+**Status:**  Em desenvolvimento
 
 ---
 
